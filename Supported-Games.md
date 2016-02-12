@@ -1,4 +1,4 @@
 No games supported at this time.
 
-### Investigation APIs for
+#### Investigating APIs for
 * [Destiny](http://destinythegame.com/)
